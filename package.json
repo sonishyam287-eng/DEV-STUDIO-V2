@@ -1,0 +1,1 @@
+{"description":"DS Productions — Photography Studio. One connected app: customer gallery and studio dashboard sharing one database.","engines":{"node":">=18"},"license":"UNLICENSED","main":"server.js","name":"dev-studio","private":true,"scripts":{"start":"node server.js"},"version":"2.0.0"}
